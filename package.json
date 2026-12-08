@@ -32,10 +32,10 @@
     "format:check": "oxfmt --ignore-path .gitignore --check ."
   },
   "devDependencies": {
-    "@types/bun": "^1.4.4",
-    "oxfmt": "^0.78.0",
-    "oxlint": "^1.93.0",
+    "@types/bun": "^1.4.5",
+    "oxfmt": "^0.82.0",
+    "oxlint": "^1.97.0",
     "typescript": "^7.0.2",
-    "wrangler": "^4.160.1"
+    "wrangler": "^4.171.1"
   }
 }
